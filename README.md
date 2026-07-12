@@ -1,4 +1,4 @@
-# 🔗 MARS P2P Direct Web Share Node
+# 🔗P2P Direct Web Share Node
 
 > An advanced, decentralized, multi-peer swarming P2P file-sharing web application featuring zero-knowledge end-to-end encryption (E2EE), automatic connection drop recovery, sequential multi-file queuing, and sub-threaded background disk streaming for large file support beyond 500 MB — all running entirely inside the browser with no server ever touching your data.
 
@@ -6,8 +6,7 @@
 
 | Field | Details |
 |---|---|
-| **Developer** | Badavath Thirupathi |
-| **Roll Number** | 23116022 |
+| **Developer** | Badavath Bhupathi |
 | **Evaluation Framework** | MARS Problem Statement 2 — Direct Browser-to-Browser File Transfer |
 | **Stack** | React · TypeScript · Vite · Node.js · Socket.io · WebRTC · AES-GCM · OPFS |
 
