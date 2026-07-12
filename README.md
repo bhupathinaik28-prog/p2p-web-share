@@ -183,7 +183,3 @@ To fully validate multi-peer mesh connections, zero-knowledge encryption, and au
 
 ---
 
-## 📄 License
-
-This project was developed as a submission for the **MARS Evaluation Framework — Problem Statement 2**.  
-**Developer:** Badavath Thirupathi · Roll No. 23116022 · IIT Roorkee
